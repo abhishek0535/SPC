@@ -1,0 +1,21 @@
+PRACTICAL 11
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Print the sum of the first n natural numbers using a while loop.
+ 
+CONCEPTS USED
+while Loop: Checks the condition i <= n before every repetition.
+Counter: i starts at 1 and increases by 1 each time.
+Accumulator: sum starts at 0 and adds each value of i.
+Example: For n = 6 the sum is 21.
+ 
+FILES IN THIS FOLDER
+  Practical_11.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_11.c -o Practical_11 -lm && ./Practical_11
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 11 in the PDF practical file in the root folder.

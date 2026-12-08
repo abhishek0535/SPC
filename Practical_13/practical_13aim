@@ -1,0 +1,22 @@
+PRACTICAL 13
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Count the digits of a number and print its reverse.
+ 
+CONCEPTS USED
+while Loop: Runs until the number becomes 0.
+Digit Extraction: num % 10 gives the last digit.
+Reverse: rev = rev * 10 + rem adds the digit to the reversed number.
+Counting: count increases once for each digit.
+Removing Digits: num /= 10 removes the last digit.
+ 
+FILES IN THIS FOLDER
+  Practical_13.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_13.c -o Practical_13 -lm && ./Practical_13
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 13 in the PDF practical file in the root folder.

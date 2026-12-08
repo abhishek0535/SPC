@@ -1,0 +1,21 @@
+PRACTICAL 14
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Generate the Fibonacci series.
+ 
+CONCEPTS USED
+Fibonacci Series: Each term is the sum of the previous two.
+Starting Values: a = 0 and b = 1.
+for Loop: Runs n times and prints one term each time.
+Updating: next = a + b, then a takes b and b takes next.
+ 
+FILES IN THIS FOLDER
+  Practical_14.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_14.c -o Practical_14 -lm && ./Practical_14
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 14 in the PDF practical file in the root folder.

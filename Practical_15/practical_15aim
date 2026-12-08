@@ -1,0 +1,22 @@
+PRACTICAL 15
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Use switch-case to check (i) vowel or consonant and (ii) positive, negative or zero.
+ 
+CONCEPTS USED
+Character Input: " %c" skips extra spaces and newlines.
+Fall-through: Several vowel cases share the same output statement.
+default: Any other character is reported as a consonant, so enter alphabets only.
+if-else: Converts the number into sign = 1, -1 or 0.
+switch on sign: Prints positive, negative or zero.
+ 
+FILES IN THIS FOLDER
+  Practical_15.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_15.c -o Practical_15 -lm && ./Practical_15
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 15 in the PDF practical file in the root folder.

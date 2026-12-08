@@ -1,0 +1,21 @@
+PRACTICAL 27
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Add two distances in feet and inches using structures.
+ 
+CONCEPTS USED
+Structure: Distance has int feet and float inch.
+Addition: Feet and inches are added separately.
+Conversion: If inches reach 12 or more, 12 is subtracted and feet increases by 1.
+Result: 5 ft 8.5 in + 4 ft 6.5 in = 10 ft 3.0 in.
+ 
+FILES IN THIS FOLDER
+  Practical_27.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_27.c -o Practical_27 -lm && ./Practical_27
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 27 in the PDF practical file in the root folder.

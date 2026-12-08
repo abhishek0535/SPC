@@ -1,0 +1,23 @@
+PRACTICAL 20
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Write functions to calculate factorial, check a prime number and swap two numbers.
+ 
+CONCEPTS USED
+User-defined Functions: Divide the program into reusable parts.
+factorial(): Multiplies all numbers from 1 to n.
+isPrime(): Returns 1 if no divisor is found.
+Call by Value: factorial() and isPrime() receive copies of values.
+Pointers: swap() receives addresses, so it changes x and y in main().
+Temporary Variable: temp holds one value during the swap.
+ 
+FILES IN THIS FOLDER
+  Practical_20.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_20.c -o Practical_20 -lm && ./Practical_20
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 20 in the PDF practical file in the root folder.

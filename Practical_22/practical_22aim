@@ -1,0 +1,22 @@
+PRACTICAL 22
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Store marks in an array, find total, average, highest and lowest, and add two matrices using 2D arrays.
+ 
+CONCEPTS USED
+1D Array: marks[5] stores five values.
+Traversal: One loop adds the marks and updates high and low.
+Average: total / 5.0 gives a decimal result.
+2D Array: A and B are 2 x 2 matrices.
+Matrix Addition: Elements in the same position are added using nested loops.
+ 
+FILES IN THIS FOLDER
+  Practical_22.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_22.c -o Practical_22 -lm && ./Practical_22
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 22 in the PDF practical file in the root folder.

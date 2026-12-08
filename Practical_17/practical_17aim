@@ -1,0 +1,22 @@
+PRACTICAL 17
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Print the 6 x 6 multiplication grid.
+ 
+CONCEPTS USED
+Outer Loop: i selects the row from 1 to 6.
+Inner Loop: j selects the column from 1 to 6.
+Product: Each position prints i * j.
+Format Specifier: %-4d left-aligns each number in a width of 4.
+ 
+FILES IN THIS FOLDER
+  Practical_17.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_17.c -o Practical_17 -lm && ./Practical_17
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 17 in the PDF practical file in the root folder.
+ 

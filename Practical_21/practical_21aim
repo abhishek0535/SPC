@@ -1,0 +1,21 @@
+PRACTICAL 21
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Experiment with auto, static, register and extern variables.
+ 
+CONCEPTS USED
+auto: The default for local variables; created again on every call.
+static: Keeps its value between calls, so it prints 1, 2, 3.
+register: Requests that the variable be kept in a CPU register; the compiler may ignore this.
+extern: Refers to a variable defined elsewhere, here the global extVar.
+ 
+FILES IN THIS FOLDER
+  Practical_21.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_21.c -o Practical_21 -lm && ./Practical_21
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 21 in the PDF practical file in the root folder.

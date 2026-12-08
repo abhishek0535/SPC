@@ -1,0 +1,22 @@
+PRACTICAL 16
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Print left-aligned and right-aligned star triangles using nested loops.
+ 
+CONCEPTS USED
+Nested Loops: A loop inside another loop.
+Outer Loop: Controls the number of rows (n).
+Inner Loop: Prints as many stars as the row number.
+Space Loop: Prints n - i spacing units before the stars to right-align the second triangle.
+\n: Moves to the next row.
+ 
+FILES IN THIS FOLDER
+  Practical_16.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_16.c -o Practical_16 -lm && ./Practical_16
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 16 in the PDF practical file in the root folder.

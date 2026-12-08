@@ -1,0 +1,21 @@
+PRACTICAL 19
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Display prime numbers between two intervals using a function.
+ 
+CONCEPTS USED
+Prime Number: A number greater than 1 divisible only by 1 and itself.
+Function: isPrime() returns 1 for prime and 0 otherwise.
+Divisibility Check: Tests divisors from 2 to num / 2.
+Interval Loop: main() checks every number from 10 to 30.
+ 
+FILES IN THIS FOLDER
+  Practical_19.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_19.c -o Practical_19 -lm && ./Practical_19
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 19 in the PDF practical file in the root folder.

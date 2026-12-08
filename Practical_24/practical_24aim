@@ -1,0 +1,21 @@
+PRACTICAL 24
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Multiply two matrices using multi-dimensional arrays.
+ 
+CONCEPTS USED
+2D Arrays: A and B are inputs and C stores the product.
+Initialisation: C starts with all zeros.
+Three Loops: i selects the row, j the column and k moves along both.
+Formula: C[i][j] += A[i][k] * B[k][j].
+ 
+FILES IN THIS FOLDER
+  Practical_24.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_24.c -o Practical_24 -lm && ./Practical_24
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 24 in the PDF practical file in the root folder.

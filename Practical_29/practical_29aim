@@ -1,0 +1,22 @@
+PRACTICAL 29
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Store information of five employees using an array of structures and an array within a structure.
+ 
+CONCEPTS USED
+Array of Structures: emp[5] stores five employees.
+Array within Structure: score[3] stores three scores for each employee.
+Loop: Visits every employee.
+Total: The three scores are added.
+Format: %-6s left-aligns the name.
+ 
+FILES IN THIS FOLDER
+  Practical_29.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_29.c -o Practical_29 -lm && ./Practical_29
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 29 in the PDF practical file in the root folder.

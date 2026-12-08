@@ -1,0 +1,22 @@
+PRACTICAL 12
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Check whether a number is an Armstrong number using a for loop.
+ 
+CONCEPTS USED
+Armstrong Number: A 3-digit number equal to the sum of the cubes of its digits, such as 153.
+for Loop: Repeats until temp becomes 0.
+Digit Extraction: % 10 takes the last digit and /= 10 removes it.
+Comparison: if-else compares the sum of cubes with the original number.
+Limitation: This logic is meant for 3-digit numbers only.
+ 
+FILES IN THIS FOLDER
+  Practical_12.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_12.c -o Practical_12 -lm && ./Practical_12
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 12 in the PDF practical file in the root folder.

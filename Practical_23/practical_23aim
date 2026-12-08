@@ -1,0 +1,22 @@
+PRACTICAL 23
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Find the duplicate elements in an array of integers.
+ 
+CONCEPTS USED
+Array: arr[] stores seven integers.
+Outer Loop: Picks one element.
+Inner Loop: Compares it with all later elements.
+break: Stops after the first match.
+Limitation: A value appearing three or more times would be printed more than once.
+ 
+FILES IN THIS FOLDER
+  Practical_23.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_23.c -o Practical_23 -lm && ./Practical_23
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 23 in the PDF practical file in the root folder.

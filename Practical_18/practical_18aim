@@ -1,0 +1,22 @@
+PRACTICAL 18
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Print the first 10 Fibonacci numbers, find the sum of even numbers till N, and use break, continue and goto.
+ 
+CONCEPTS USED
+Fibonacci: A for loop adds the previous two terms to make the next.
+Even Sum: The loop starts at 2 and steps by 2 up to n = 10, giving 30.
+continue: Skips the rest of the current iteration (2 is not printed).
+goto: Jumps to the label stop when i is 5.
+break: Exits a loop. Here it is never reached because goto leaves the loop first at i = 5.
+ 
+FILES IN THIS FOLDER
+  Practical_18.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_18.c -o Practical_18 -lm && ./Practical_18
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 18 in the PDF practical file in the root folder.
