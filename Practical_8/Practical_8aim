@@ -1,0 +1,22 @@
+PRACTICAL 8
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Find the maximum of three numbers using the ternary operator and perform type casting between int, float and char.
+ 
+CONCEPTS USED
+Ternary Operator: condition ? value1 : value2 chooses one of two values.
+Nested Ternary: First compares a with b, then compares the larger one with c.
+int to float: (float)num makes 7 / 2 give 3.50 instead of 3.
+float to int: (int)price drops the decimal part, so 49.95 becomes 49.
+int to char: 66 is the ASCII code of 'B'.
+ 
+FILES IN THIS FOLDER
+  Practical_8.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_8.c -o Practical_8 -lm && ./Practical_8
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 8 in the PDF practical file in the root folder.

@@ -1,0 +1,22 @@
+PRACTICAL 3
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Write a program using macros and preprocessor directives, creating constants with #define and showing the effect of comments.
+ 
+CONCEPTS USED
+Preprocessor: Processes lines starting with # before compilation.
+Symbolic Constants: PI and COLLEGE_NAME are replaced by their values wherever used.
+Macro with Argument: AREA_CIRCLE(r) expands to (PI * (r) * (r)). The brackets keep the order of calculation correct.
+Comments: The statement radius = 100.0 is inside a comment, so the radius stays 5.0.
+Output Statements: printf() displays the college name, radius and area.
+ 
+FILES IN THIS FOLDER
+  Practical_3.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_3.c -o Practical_3 -lm && ./Practical_3
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 3 in the PDF practical file in the root folder.

@@ -1,0 +1,22 @@
+PRACTICAL 10
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Calculate grades using an else-if ladder and display remarks using switch-case.
+ 
+CONCEPTS USED
+Input: scanf() reads the marks.
+else-if Ladder: Checks 90, 75, 60 and 40 in order to give grade A, B, C, D or F.
+switch-case: Matches the grade character and prints its remark.
+break: Stops execution from continuing into the next case.
+default: Runs if no case matches.
+ 
+FILES IN THIS FOLDER
+  Practical_10.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_10.c -o Practical_10 -lm && ./Practical_10
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 10 in the PDF practical file in the root folder.

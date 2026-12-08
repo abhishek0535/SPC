@@ -1,0 +1,22 @@
+PRACTICAL 4
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Take the name, age and marks in three subjects as input and print them in a formatted way.
+ 
+CONCEPTS USED
+Character Array: name[50] stores the student's first name.
+scanf(): Reads input. %s reads one word, %d an integer and %f a decimal number.
+Address-of Operator (&): Gives scanf() the memory location of age and the marks.
+Calculation: total is the sum of the three marks and percentage is (total / 300) x 100.
+Formatted Output: %.2f shows two decimal places and %% prints the % sign.
+ 
+FILES IN THIS FOLDER
+  Practical_4.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_4.c -o Practical_4 -lm && ./Practical_4
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 4 in the PDF practical file in the root folder.

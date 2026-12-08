@@ -1,0 +1,23 @@
+PRACTICAL 2
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Write a simple C program to print "Hello, C!" with comments, and experiment with main() and basic syntax.
+ 
+CONCEPTS USED
+Comments: // is used for a single line and /* */ for multiple lines. The compiler ignores them.
+Header File: stdio.h provides printf().
+main() Function: Holds the statements that are executed.
+Syntax: Statements end with a semicolon and blocks are enclosed in braces.
+printf(): Prints "Hello, C!" followed by a new line.
+return 0: Indicates successful termination.
+ 
+FILES IN THIS FOLDER
+  Practical_2.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_2.c -o Practical_2 -lm && ./Practical_2
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 2 in the PDF practical file in the root folder.

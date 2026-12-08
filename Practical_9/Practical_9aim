@@ -1,0 +1,22 @@
+PRACTICAL 9
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Evaluate V = u + at, S = ut + 1/2 at^2, T = 2a + sqrt(b) + 9c and H = sqrt(b^2 + p^2).
+ 
+CONCEPTS USED
+Variables: float is used for the inputs and results.
+Operator Precedence: Multiplication is done before addition.
+math.h and sqrt(): sqrt() calculates the square root.
+Fraction: 0.5 is used because 1/2 in integer division gives 0.
+Linking: -lm links the maths library on systems that need it.
+ 
+FILES IN THIS FOLDER
+  Practical_9.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_9.c -o Practical_9 -lm && ./Practical_9
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 9 in the PDF practical file in the root folder.

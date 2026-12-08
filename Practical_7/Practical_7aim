@@ -1,0 +1,24 @@
+PRACTICAL 7
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Perform arithmetic, relational, logical, assignment, increment/decrement and bitwise operations.
+ 
+CONCEPTS USED
+Arithmetic: + - * / % perform calculations on a = 10 and b = 3.
+Relational: > and == compare values and give 1 (true) or 0 (false).
+Logical: && needs both conditions true, || needs at least one, and ! reverses the result.
+Assignment: x += b means x = x + b.
+Increment/Decrement: ++a increases and --b decreases the value before it is used.
+Bitwise: & | ^ work on individual bits; << 1 doubles and >> 1 halves this positive number.
+Note: a and b are 11 and 2 when the bitwise line runs.
+ 
+FILES IN THIS FOLDER
+  Practical_7.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_7.c -o Practical_7 -lm && ./Practical_7
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 7 in the PDF practical file in the root folder.

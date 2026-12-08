@@ -1,0 +1,22 @@
+PRACTICAL 6
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Demonstrate data types and type modifiers, print their sizes using sizeof() and perform arithmetic operations.
+ 
+CONCEPTS USED
+Data Types: char, int, float and double store different kinds of values.
+Type Modifiers: short, long and unsigned change the size or range of int.
+sizeof Operator: Gives the size in bytes; %zu is used to print it. Sizes can differ between systems.
+Arithmetic: Sum, difference, product, quotient and remainder of 15 and 4 are printed.
+Integer Division: 15 / 4 gives 3 because the decimal part is dropped, and 15 % 4 gives 3.
+ 
+FILES IN THIS FOLDER
+  Practical_6.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_6.c -o Practical_6 -lm && ./Practical_6
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 6 in the PDF practical file in the root folder.

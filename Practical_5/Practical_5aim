@@ -1,0 +1,23 @@
+PRACTICAL 5
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Arshdeep Kaur
+ 
+AIM
+Declare variables of different types and constants, print them, and experiment with naming conventions and scope.
+ 
+CONCEPTS USED
+Data Types: int stores whole numbers, float decimal numbers and char a single character.
+Constant: const int MAX_MARKS cannot be changed after it is initialised.
+Global Variable: globalVar is declared outside main() and can be used throughout the file.
+Local Variable: studentCount, average_score and gradeLetter exist only inside main().
+Block Scope: blockVar exists only inside the inner braces.
+Naming: Names may use letters, digits and underscores but cannot start with a digit.
+ 
+FILES IN THIS FOLDER
+  Practical_5.c
+ 
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_5.c -o Practical_5 -lm && ./Practical_5
+ 
+OUTPUT SCREENSHOT
+  See Experiment No. 5 in the PDF practical file in the root folder.
